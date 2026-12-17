@@ -4,76 +4,102 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Jonathon Blevins | eCommerce Marketing Leader" />
-  
+
   <title>Jonathon Blevins | Digital Marketing Leader</title>
-  <link rel="icon" type="image/x-icon" href="images/favicon.png">
-  
-  <link rel="stylesheet" href="assets/main-style.css" />
-  <link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer" />
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Cardo:ital@1&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
   <link
     rel="stylesheet"
     href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
   />
-  
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="assets/main-js.js"></script>
+  <link rel="stylesheet" href="assets/main-style.css" />
 
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script defer src="assets/main-js.js"></script>
 </head>
 
 <body class="body">
-  
+
   <header class="header">
     <div class="container header-container">
       <h1 class="site-title">Jonathon Blevins</h1>
-      <p class="tagline">eCommerce Leader & Omnichannel Digital Marketer</p>
-      <button id="mode-toggle" class="mode-toggle">Dark Mode</button>
+      <p class="tagline">eCommerce Leader &amp; Omnichannel Digital Marketer</p>
+      <button id="mode-toggle" class="mode-toggle" type="button" aria-pressed="false">
+        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        <span>Dark Mode</span>
+      </button>
     </div>
   </header>
 
   <main class="main-content">
     <section class="hero">
       <div class="container hero-container">
-        <svg id="maks" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="50 50 900 900">
-        <defs>
-          <clipPath id="clip-path">
-            <circle cx="500" cy="500" r="450"/>
-          </clipPath>
-          <radialGradient id="sky" cx="565" cy="533" r="491" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#fff"/>
-            <stop offset="1" stop-color="#789"/>
-          </radialGradient>
-          <filter id="blur-frontflakes" x="-50%" y="-50%" width="200%" height="200%">
-        <feGaussianBlur in="SourceGraphic" stdDeviation="3" />
-      </filter>
-        </defs>
-        <g clip-path="url(#clip-path)">
-          <rect id="sky" fill="url(#sky)" width="1000" height="1000"/>
-          <path fill="#cde" d="M231,349l65,81l48,-41l71,69l115,-60l178,120l0,334l-708,-6l-2,-300l233,-197z"/>
-          <path fill="#fff" d="M173 398 L195 434 L233 404 L272 401 L231 349 L173 398 Z M308 420 L336 444 L376 420 L344 389 L308 420 Z M493 418 L525 444 L571 425 L530 398 L493 418 Z"/>
-          <path fill="#bcd" d="M 0 500 a 800 800 0 0 1 500 50 a 800 800 0 0 1 500 0v1000 h-1000z"/>
-          <path fill="#abc" d="M -100 700 a 800 800 0 0 1 400 50 a 800 800 0 0 1 600 0v1000 h-1000z"/>
-          <path d="m200,0q20,100,0,200t0,200t0,200t0,200t0,200m100,-1050q40,100,0,200t0,200t0,200t0,200t0,200m100,-900q60,100,0,200t0,200t0,200t0,200t0,200m100,-1110q80,100,0,200t0,200t0,200t0,200t0,200m100,-880q100,100,0,200t0,200t0,200t0,200t0,200m100,-1140q80,100,0,200t0,200t0,200t0,200t0,200m100,-840q60,100,0,200t0,200t0,200t0,200t0,200m100,-1080q40,100,0,200t0,200t0,200t0,200t0,200m100,-1000q20,100,0,200t0,200t0,200t0,200t0,200" 
-              stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 123"
-              fill="none"  opacity="0.4">
-          <animate attributeName="stroke-dashoffset" to="-123" dur="2s" begin="-0.9s" repeatCount="indefinite" />
-          </path>
-          <path fill="#fff" d="m 710 0 l -26 1000 114 0 l -20 -1000"/>
-          <path fill="black" d="M 703 370 l40,12l-40,9
-            M 705,292l46,12l-46,8
-            M707,150l25,6l-25,5
-            M699,476l40,12l-40,9
-            M692,637l59,12t-60,9
-            M683,790l61,12t-63,9
-            M800,749l-56,-11t55,-8
-            M786,452l-42,-8t41,-6
-            M782,345l-28,-3l28,-3
-            M779,213l-25,-8l25,-4"/>
-          <path d="m 100 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
+        <svg id="maks" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="50 50 900 900" role="img" aria-label="Animated snowy mountain illustration">
+          <defs>
+            <clipPath id="clip-path">
+              <circle cx="500" cy="500" r="450"/>
+            </clipPath>
+            <radialGradient id="sky" cx="565" cy="533" r="491" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#fff"/>
+              <stop offset="1" stop-color="#789"/>
+            </radialGradient>
+            <filter id="blur-frontflakes" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="3" />
+            </filter>
+          </defs>
+          <g clip-path="url(#clip-path)">
+            <rect id="sky-bg" fill="url(#sky)" width="1000" height="1000"/>
+            <path fill="#cde" d="M231,349l65,81l48,-41l71,69l115,-60l178,120l0,334l-708,-6l-2,-300l233,-197z"/>
+            <path fill="#fff" d="M173 398 L195 434 L233 404 L272 401 L231 349 L173 398 Z M308 420 L336 444 L376 420 L344 389 L308 420 Z M493 418 L525 444 L571 425 L530 398 L493 418 Z"/>
+            <path fill="#bcd" d="M 0 500 a 800 800 0 0 1 500 50 a 800 800 0 0 1 500 0v1000 h-1000z"/>
+            <path fill="#abc" d="M -100 700 a 800 800 0 0 1 400 50 a 800 800 0 0 1 600 0v1000 h-1000z"/>
+            <path d="m200,0q20,100,0,200t0,200t0,200t0,200t0,200m100,-1050q40,100,0,200t0,200t0,200t0,200t0,200m100,-900q60,100,0,200t0,200t0,200t0,200t0,200m100,-1110q80,100,0,200t0,200t0,200t0,200t0,200m100,-880q100,100,0,200t0,200t0,200t0,200t0,200m100,-1140q80,100,0,200t0,200t0,200t0,200t0,200m100,-840q60,100,0,200t0,200t0,200t0,200t0,200m100,-1080q40,100,0,200t0,200t0,200t0,200t0,200m100,-1000q20,100,0,200t0,200t0,200t0,200t0,200"
+                stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="0 123"
+                fill="none" opacity="0.4">
+              <animate attributeName="stroke-dashoffset" to="-123" dur="2s" begin="-0.9s" repeatCount="indefinite" />
+            </path>
+            <path fill="#fff" d="m 710 0 l -26 1000 114 0 l -20 -1000"/>
+            <path fill="black" d="M 703 370 l40,12l-40,9
+              M 705,292l46,12l-46,8
+              M707,150l25,6l-25,5
+              M699,476l40,12l-40,9
+              M692,637l59,12t-60,9
+              M683,790l61,12t-63,9
+              M800,749l-56,-11t55,-8
+              M786,452l-42,-8t41,-6
+              M782,345l-28,-3l28,-3
+              M779,213l-25,-8l25,-4"/>
+            <path d="m 100 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
+                M 200 -50 q 40 100 0 200 t0 200 0 200 0 200 0 200
+                M 300 50 q 60 100 0 200 t0 200 0 200 0 200 0 200
+                M 400 -60 q 80 100 0 200 t0 200 0 200 0 200 0 200
+                M 500 60 q 100 100 0 200 t0 200 0 200 0 200 0 200
+                M 600 -80 q 80 100 0 200 t0 200 0 200 0 200 0 200
+                M 700 80 q 60 100 0 200 t0 200 0 200 0 200 0 200
+                M 800 0 q 40 100 0 200 t0 200 0 200 0 200 0 200
+                M 900 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
+                " stroke="#fff" stroke-width="20" opacity="1" stroke-linecap="round" stroke-dasharray="0 321"
+                fill="none"
+                filter="url(#blur-frontflakes)">
+              <animate attributeName="stroke-dashoffset" to="-321" dur="3s" repeatCount="indefinite" />
+            </path>
+            <path id="hiddenSquiggle" d="
+              m200,0q20,100,0,200t0,200t0,200t0,200t0,200m100,-1050q40,100,0,200t0,200t0,200t0,200t0,200m100,-900q60,100,0,200t0,200t0,200t0,200t0,200m100,-1110q80,100,0,200t0,200t0,200t0,200t0,200m100,-880q100,100,0,200t0,200t0,200t0,200t0,200m100,-1140q80,100,0,200t0,200t0,200t0,200t0,200m100,-840q60,100,0,200t0,200t0,200t0,200t0,200m100,-1080q40,100,0,200t0,200t0,200t0,200t0,200m100,-1000q20,100,0,200t0,200t0,200t0,200t0,200
+              m 100 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
               M 200 -50 q 40 100 0 200 t0 200 0 200 0 200 0 200
               M 300 50 q 60 100 0 200 t0 200 0 200 0 200 0 200
               M 400 -60 q 80 100 0 200 t0 200 0 200 0 200 0 200
@@ -82,307 +108,156 @@
               M 700 80 q 60 100 0 200 t0 200 0 200 0 200 0 200
               M 800 0 q 40 100 0 200 t0 200 0 200 0 200 0 200
               M 900 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
-              " stroke="#fff" stroke-width="20" opacity="1" stroke-linecap="round" stroke-dasharray="0 321"
-              fill="none"
-              filter="url(#blur-frontflakes)"
-              >
-              <animate attributeName="stroke-dashoffset" to="-321" dur="3s" repeatCount="indefinite" />
-              </path>
-          
-           <path id="hiddenSquiggle" d="
-            m200,0q20,100,0,200t0,200t0,200t0,200t0,200m100,-1050q40,100,0,200t0,200t0,200t0,200t0,200m100,-900q60,100,0,200t0,200t0,200t0,200t0,200m100,-1110q80,100,0,200t0,200t0,200t0,200t0,200m100,-880q100,100,0,200t0,200t0,200t0,200t0,200m100,-1140q80,100,0,200t0,200t0,200t0,200t0,200m100,-840q60,100,0,200t0,200t0,200t0,200t0,200m100,-1080q40,100,0,200t0,200t0,200t0,200t0,200m100,-1000q20,100,0,200t0,200t0,200t0,200t0,200
-            m 100 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
-                    M 200 -50 q 40 100 0 200 t0 200 0 200 0 200 0 200
-                    M 300 50 q 60 100 0 200 t0 200 0 200 0 200 0 200
-                    M 400 -60 q 80 100 0 200 t0 200 0 200 0 200 0 200
-                    M 500 60 q 100 100 0 200 t0 200 0 200 0 200 0 200
-                    M 600 -80 q 80 100 0 200 t0 200 0 200 0 200 0 200
-                    M 700 80 q 60 100 0 200 t0 200 0 200 0 200 0 200
-                    M 800 0 q 40 100 0 200 t0 200 0 200 0 200 0 200
-                    M 900 0 q 20 100 0 200 t0 200 0 200 0 200 0 200
-                    " stroke="#fff" stroke-width="1" opacity="1" stroke-linecap="round" 
-                    fill="none"
-                    >
-                  
-                    </path>
-              </g>
-                <circle cx="500" cy="500" r="420" stroke="#fff" stroke-width="10" opacity="0.9" fill="none"/>
-            </svg>
-        <!-- <img src="images/portrait.png" alt="Jonathon Blevins headshot" class="profile-image" /> -->
-          <div class="hero-text">
-          <h3 class="section-title">Welcome</h3>
+              " stroke="#fff" stroke-width="1" opacity="1" stroke-linecap="round"
+              fill="none">
+            </path>
+          </g>
+          <circle cx="500" cy="500" r="420" stroke="#fff" stroke-width="10" opacity="0.9" fill="none"/>
+        </svg>
+
+        <div class="hero-text">
+          <h2 class="section-title">Welcome</h2>
           <p class="intro-text">
-            Thanks for stopping by. My name is Jonathon and I'm an accomplished digital marketing leader with over 15 years of experience driving growth in eCommerce through data-driven strategy, omnichannel execution, and customer-centric retention programs. I'm currently managing digital operations at EquipmentShare. Here's <a href="https://docs.google.com/document/d/1aCyVdkssguyvfqQeNRmxBwHSstWCKJlR2DWOPmyG2Yo" target="_blank">my resume</a> and a little more about me...
+            Thanks for stopping by. My name is Jonathon and I'm a digital marketing leader with over 15 years of experience driving growth in eCommerce through data-driven strategy, omnichannel execution, and customer-centric retention programs. I'm currently a digital marketing analyst at Carfax. Here's <a href="https://docs.google.com/document/d/1aCyVdkssguyvfqQeNRmxBwHSstWCKJlR2DWOPmyG2Yo" target="_blank" rel="noopener noreferrer">my resume</a> and a little more about me...
           </p>
         </div>
       </div>
     </section>
 
-
     <section class="work-history">
-      <ul id="cards">
-        <li class="card" id="card_1">
-          <div class="card__content">
-            <div>
+      <div class="container work-history-container">
+        <h2 class="section-title">Here's what I've done</h2>
+        <ul id="cards">
+          <li class="card" id="card_1">
+            <div class="card__content">
+              <div class="card__text">
+                <h3 class="job-title">Digital Marketing Analyst</h3>
+                <p class="job-company">Carfax (Mobility Global, Inc)</p>
+                <p class="job-dates">Nov 2025 – Present</p>
+                <p class="job-description">
+                  At Carfax, I analyze web and app performance metrics across Adobe Analytics and Google Analytics to turn digital data into clear, actionable insights. I write SQL queries to pull and structure reporting data, and leverage advanced expertise in Google Sheets and Excel to build recurring reports for senior leadership. Beyond reporting, I develop scalable internal tools for my team—such as custom Google Apps—and manage the ongoing maintenance and deployment of that code within the Google Cloud ecosystem.
+                </p>
+              </div>
+              <figure>
+                <img src="images/carfax-ss-1x1.png" alt="Carfax Homepage" />
+              </figure>
+            </div>
+          </li>
+          <li class="card" id="card_2">
+            <div class="card__content">
+              <div class="card__text">
                 <h3 class="job-title">eCommerce Manager</h3>
                 <p class="job-company">EquipmentShare, Inc</p>
-                <p class="job-dates">Jun 2021 – Present</p>
+                <p class="job-dates">Jun 2021 – Sep 2025</p>
                 <p class="job-description">
-                  As an eCommerce Manager, I led a team of channel marketers who relied on me as a subject matter expert to coordinate and execute campaigns across all digital marketing channels. I served as the primary analyst, overseeing reporting and insights while also managing the full analytics implementation. In addition, I was responsible for maintaining the entire digital business infrastructure, including website operations, digital merchandising, and ongoing site enhancements to support performance and scalability. I am the sole product owner and oversee the site roadmap, implementation, development, and maintenance of the <a href="https://shop.equipmentshare.com/" target="_blank">Shop store</a>, the <a href="https://used.equipmentshare.com/" target="_blank">Used Fleet</a> site, and the company <a href="https://swag.equipmentshare.com/" target="_blank">Swag store</a>. I built the <a href="https://shop.equipmentshare.com/pages/building-blocks-blog" target="_blank">Building Blocks blog</a> from scratch, ranked #28 of the top heavy equipment blogs by FeedSpot.</p>
+                  As an eCommerce Manager, I led a team of channel marketers who relied on me as a subject matter expert to coordinate and execute campaigns across all digital marketing channels. I served as the primary analyst, overseeing reporting and insights while also managing the full analytics implementation. In addition, I was responsible for maintaining the entire digital business infrastructure, including website operations, digital merchandising, and ongoing site enhancements to support performance and scalability. I am the sole product owner and oversee the site roadmap, implementation, development, and maintenance of the <a href="https://shop.equipmentshare.com/" target="_blank" rel="noopener noreferrer">Shop store</a>, the <a href="https://used.equipmentshare.com/" target="_blank" rel="noopener noreferrer">Used Fleet</a> site, and the company <a href="https://swag.equipmentshare.com/" target="_blank" rel="noopener noreferrer">Swag store</a>. I built the <a href="https://shop.equipmentshare.com/pages/building-blocks-blog" target="_blank" rel="noopener noreferrer">Building Blocks blog</a> from scratch, ranked #28 of the top heavy equipment blogs by FeedSpot.
+                </p>
+              </div>
+              <figure>
+                <img src="images/shop-ss-raw-1x1.png" alt="EquipmentShare Shop Homepage" loading="lazy" />
+              </figure>
             </div>
-            <figure>
-              <img src="images/shop-ss-raw-1x1.png" alt="The EquipmentShare Shop Homepage">
-            </figure>
-          </div>
-        </li>
-        <li class="card" id="card_2">
-          <div class="card__content">
-            <div>
-              <h3 class="job-title">Digital Retention Marketing Specialist</h3>
-              <p class="job-company">American Outdoor Brands</p>
-              <p class="job-dates">Nov 2018 – Jun 2021</p>
-              <p class="job-description">
-                As a Digital Retention Specialist, I served as a business analyst focused on turning analytics and inventory metrics into actionable reporting. I designed and built email campaigns using Adobe Creative Suite, Mailchimp, and Salesforce Marketing Cloud Email Studio, incorporating detailed link tracking for performance insights. Additionally, I contributed front-end development work within Salesforce Commerce Cloud and WordPress, emphasizing responsive, mobile-friendly design to enhance user experience and engagement. I also produced full funnel marketing plans and created landing pages, such as the <a href="https://store.smith-wesson.com/for-women-by-women/" target="_blank">For Women By Women</a> campaign and the <a href="https://www.caldwellshooting.com/ballistic-calculator/" target="_blank">Caldwell Ballsitic Calculator</a>.
-              </p>
+          </li>
+          <li class="card" id="card_3">
+            <div class="card__content">
+              <div class="card__text">
+                <h3 class="job-title">Digital Retention Marketing Specialist</h3>
+                <p class="job-company">American Outdoor Brands</p>
+                <p class="job-dates">Nov 2018 – Jun 2021</p>
+                <p class="job-description">
+                  As a Digital Retention Specialist, I served as a business analyst focused on turning analytics and inventory metrics into actionable reporting. I designed and built email campaigns using Adobe Creative Suite, Mailchimp, and Salesforce Marketing Cloud Email Studio, incorporating detailed link tracking for performance insights. Additionally, I contributed front-end development work within Salesforce Commerce Cloud and WordPress, emphasizing responsive, mobile-friendly design to enhance user experience and engagement. I also produced full funnel marketing plans and created landing pages, such as the <a href="https://store.smith-wesson.com/for-women-by-women/" target="_blank" rel="noopener noreferrer">For Women By Women</a> campaign and the <a href="https://www.caldwellshooting.com/ballistic-calculator/" target="_blank" rel="noopener noreferrer">Caldwell Ballistic Calculator</a>.
+                </p>
+              </div>
+              <figure>
+                <img src="images/sw-ss-raw-1x1.png" alt="Smith &amp; Wesson eCommerce Homepage" loading="lazy" />
+              </figure>
             </div>
-            <figure>
-              <img src="images/sw-ss-raw-1x1.png" alt="Image description">
-            </figure>
-          </div>
-        </li>
-        <li class="card" id="card_3">
-          <div class="card__content">
-            <div>
-              <h3 class="job-title">Analytics Manager</h3>
+          </li>
+          <li class="card" id="card_4">
+            <div class="card__content">
+              <div class="card__text">
+                <h3 class="job-title">Analytics Manager</h3>
                 <p class="job-company">MBS Textbook Exchange, LLC</p>
                 <p class="job-dates">Jan 2016 – Oct 2018</p>
                 <p class="job-description">
-                  As an Analytics Manager, I oversaw the implementation and management of Google Analytics and Adobe Analytics for the MBS Direct (800+ subdomains) and <a href="https://www.textbooks.com/" target="_blank">Textbooks.com</a> websites. I was responsible for developing and executing analytics strategies, ensuring accurate tracking through code implementation, and delivering insightful reporting and analysis across all digital marketing channels to support data-driven decision-making. I also maintained the company wide product feed for 1.1 million products which syndicated to partner channels, such as Google Ads.
+                  As an Analytics Manager, I oversaw the implementation and management of Google Analytics and Adobe Analytics for the MBS Direct (800+ subdomains) and <a href="https://www.textbooks.com/" target="_blank" rel="noopener noreferrer">Textbooks.com</a> websites. I was responsible for developing and executing analytics strategies, ensuring accurate tracking through code implementation, and delivering insightful reporting and analysis across all digital marketing channels to support data-driven decision-making. I also maintained the company wide product feed for 1.1 million products which syndicated to partner channels, such as Google Ads.
                 </p>
+              </div>
+              <figure>
+                <img src="images/mbs-ss-raw-1x1.png" alt="MBS Direct Website Homepage" loading="lazy" />
+              </figure>
             </div>
-            <figure>
-              <img src="images/mbs-ss-raw-1x1.png" alt="Image description">
-            </figure>
-          </div>
-        </li>
-        <li class="card" id="card_4">
-          <div class="card__content">
-            <div>
-              <h3 class="job-title">Senior Marketing Associate</h3>
-              <p class="job-company">Textbooks.com</p>
-              <p class="job-dates">Nov 2008 – Jan 2016</p>
-              <p class="job-description">
-                I managed multi-partner Comparison Shopping Engine campaigns featuring a product catalog of over a million items, oversaw email marketing from campaign creation to performance analysis, and generated analytics reports using Omniture and Google Analytics to track customer behavior. I started with comparison shopping engines, optimizing campaigns on a category and product level for high ROAS returns. From there I dabbled in Paid Search, Affiliate Marketing, and more. Additionally, I was responsible for maintaining monthly reports on company-wide expenses and sales.
-              </p>
+          </li>
+          <li class="card" id="card_5">
+            <div class="card__content">
+              <div class="card__text">
+                <h3 class="job-title">Senior Marketing Associate</h3>
+                <p class="job-company">Textbooks.com</p>
+                <p class="job-dates">Nov 2008 – Jan 2016</p>
+                <p class="job-description">
+                  I managed multi-partner Comparison Shopping Engine campaigns featuring a product catalog of over a million items, oversaw email marketing from campaign creation to performance analysis, and generated analytics reports using Omniture and Google Analytics to track customer behavior. I started with comparison shopping engines, optimizing campaigns on a category and product level for high ROAS returns. From there I dabbled in Paid Search, Affiliate Marketing, and more. Additionally, I was responsible for maintaining monthly reports on company-wide expenses and sales.
+                </p>
+              </div>
+              <figure>
+                <img src="images/tb-ss-raw-1x1.png" alt="Textbooks.com Homepage" loading="lazy" />
+              </figure>
             </div>
-            <figure>
-              <img src="images/tb-ss-raw-1x1.png" alt="Image description">
-            </figure>
-          </div>
-        </li>
-      </ul>
-
-    </section>
-
-    
-
-    <section class="skills">
-      <div class="container skill-container">
-        <h2 class="section-title">Skills</h2>
-        <ul class="skills-list">
-          <li class="skill-item"><b>Web Analytics:</b><br />Google Analytics, Adobe Analytics (Omniture), Google Tag Manager</li>
-          <li class="skill-item"><b>Email Marketing:</b><br />Salesforce Marketing Cloud, Mailchimp, Klaviyo</li>
-          <li class="skill-item"><b>Organic Search Marketing:</b><br />Ahrefs, SEMRush, The HOTH, Screaming Frog, Spyfu</li>
-          <li class="skill-item"><b>Paid Search Marketing:</b><br />Google AdWords, Bing Ads</li>
-          <li class="skill-item"><b>Affiliate Marketing:</b><br />Commission Junction, Impact, ExpertVoice</li>
-          <li class="skill-item"><b>Marketplace Sales:</b><br />eBay, Amazon</li>
-          <li class="skill-item"><b>Front-End Development:</b><br />HTML, CSS, JavaScript, Responsive Design</li>
-          <li class="skill-item"><b>Back-End Development:</b><br />Liquid, GraphQL</li>
-          <li class="skill-item"><b>Platforms:</b><br />Shopify, Salesforce Commerce Cloud, WordPress</li>
-          <li class="skill-item"><b>Design & UX:</b><br />Adobe Creative Suite (Photoshop, Illustrator), Figma</li>
-          <li class="skill-item"><b>Reporting & Analysis:</b><br />Customer Behavior, Site Navigation, Conversions, A/B Testing</li>
-          <li class="skill-item"><b>Team Leadership & Collaboration:</b><br />Cross-functional Coordination, Strategic Planning</li>
-          <li class="skill-item"><b>Marketing Strategy:</b><br />Campaign Management, Retention Strategy, CRO</li>
-          <li class="skill-item"><b>Digital Infrastructure:</b><br />Site Maintenance, Merchandising, Data Feeds</li>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- --------------------- -->
-    <!-- Cat Honeycomb Section -->
-    <!-- --------------------- -->
-
-    <!-- comment 
-    <section class="cat-hexagons">
-      <div class="container nex-container">
-
-      <h2 class="cat-title">The Ones We've Saved</h2>
-      <p class="cat-text">My wife and I both love animals and we spend most of our free time caring for the ones other people abandon. They're sometimes difficult and usually come with  heart-breaking stories, but we believe in helping the ones no one else can. All of them have gone on to find loving homes, oftentimes with us.</p>
-      <div class="hex_row_odd"> 
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1459745930869-b3d0d72c3cbb?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Scout</h2>
-                  <p>found buried up to his neck, our best boy, the reason we do it all</p>
-                </div>  
-              </div> 
-            </div>
-          </div>
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1502680390469-be75c86b636f?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Baji</h2>
-                  <p>the scared kitten no one would take</p>
-                </div>  
-              </div> 
-            </div>
-          </div> 
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1513569143478-b38b2c0ef97f?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Titus</h2>
-                  <p>attacked humans, was going to be put down</p>
-                </div>  
-              </div> 
-            </div>
-          </div>
-        </div> 
+    <section class="skills">
+      <div class="container skill-container">
+        <h2 class="section-title">Here's what I've worked with</h2>
+        <ul class="skills-list">
+          <li class="skill-item"><strong class="skill-label">Web Analytics</strong>Google Analytics, Adobe Analytics (Omniture), Google Tag Manager</li>
+          <li class="skill-item"><strong class="skill-label">Email Marketing</strong>Salesforce Marketing Cloud, Mailchimp, Klaviyo</li>
+          <li class="skill-item"><strong class="skill-label">Organic Search Marketing</strong>Ahrefs, SEMRush, The HOTH, Screaming Frog, Spyfu</li>
+          <li class="skill-item"><strong class="skill-label">Paid Search Marketing</strong>Google AdWords, Bing Ads</li>
+          <li class="skill-item"><strong class="skill-label">Affiliate Marketing</strong>Commission Junction, Impact, ExpertVoice</li>
+          <li class="skill-item"><strong class="skill-label">Marketplace Sales</strong>eBay, Amazon</li>
+          <li class="skill-item"><strong class="skill-label">Front-End Development</strong>HTML, CSS, JavaScript, Responsive Design</li>
+          <li class="skill-item"><strong class="skill-label">Back-End Development</strong>Liquid, GraphQL</li>
+          <li class="skill-item"><strong class="skill-label">Platforms</strong>Shopify, Salesforce Commerce Cloud, WordPress</li>
+          <li class="skill-item"><strong class="skill-label">Design &amp; UX</strong>Adobe Creative Suite (Photoshop, Illustrator), Figma</li>
+          <li class="skill-item"><strong class="skill-label">Reporting &amp; Analysis</strong>Customer Behavior, Site Navigation, Conversions, A/B Testing</li>
+          <li class="skill-item"><strong class="skill-label">Team Leadership &amp; Collaboration</strong>Cross-functional Coordination, Strategic Planning</li>
+          <li class="skill-item"><strong class="skill-label">Marketing Strategy</strong>Campaign Management, Retention Strategy, CRO</li>
+          <li class="skill-item"><strong class="skill-label">Digital Infrastructure</strong>Site Maintenance, Merchandising, Data Feeds</li>
+          <li class="skill-item"><strong class="skill-label">Agentic Engineering</strong>Claude Code, Antigravity, Copilot</li>
+          <li class="skill-item"><strong class="skill-label">Cloud Deployment</strong>Google Cloud Platform</li>
+        </ul>
       </div>
-
-      <div class="hex_row_even"> 
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1509914398892-963f53e6e2f1?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Gypsy</h2>
-                  <p>Luna's sister, abandoned at a young age</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1505937059382-aab581fd88c8?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Luna</h2>
-                  <p>Gypsy's sister, behavioral problems and allergies</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1530035415911-95194de4ebcc?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Albion</h2>
-                  <p>abandoned on a farm, asthmatic</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1519789110007-0e751882be76?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Pippa</h2>
-                  <p>paralyzed from the bottom half, scheduled to be put down</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-        
-      <div class="hex_row_odd"> 
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1470093717298-580960d32547?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Thor</h2>
-                  <p>abandoned when his owner had to relocate</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1529824928094-f9909a073398?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Kit</h2>
-                  <p>abandoned, the one I regret not keeping</p>
-                </div>  
-              </div>
-            </div>
-          </div> 
-        </div>
-        
-        <div class="center">
-          <div class="hexagon">
-            <div class="hex1">
-              <div class="hex2" style="background: url('https://images.unsplash.com/photo-1518200485539-027af735541e?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80') center no-repeat">
-                <div class="desc">
-                  <h2>Mama Paws</h2>
-                  <p>the abandoned polydactyl and her litter</p>
-                </div>  
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     </section>
-    -->
 
     <section class="experience">
       <div class="container experience-container">
-        <h2 class="section-title">Professional Experience</h2>
+        <h2 class="section-title">Here are a few career highlights</h2>
 
         <div class="carousel-container">
-         <button class="arrow left">&#10094;</button> 
+          <button class="arrow left" type="button" aria-label="Previous case study">&#10094;</button>
 
           <div class="slider-wrapper">
-
             <div class="slider-track">
 
               <div class="case">
                 <h3 class="case-title">My Experience as an Omnichannel Marketer</h3>
                 <p class="case-company">EquipmentShare</p>
                 <p class="case-description">
-                  During my time as a marketing professional, I was fortunate enough to work every major digital sales channel. The Director I worked for asked me to step in when a channel marketers left the company to hold up a channel, or often even stand up my own channel where one didn't exist to hand off to another marketer.
+                  During my time as a marketing professional, I was fortunate enough to work every major digital sales channel. The Director I worked for asked me to step in when a channel marketer left the company to hold up a channel, or often even stand up my own channel where one didn't exist to hand off to another marketer.
                   <br /><br />
-                  Eventually I settled into the role of Analytics manager and used my experience in every channel to deliver impactful insights into channel performance. My main strength as an analytics manager was my experience in each channel, allowing me to insightfully understand changes in channel performance and communicate actionable changes in the context of each unique channel.
+                  Eventually I settled into the role of Analytics Manager and used my experience in every channel to deliver impactful insights into channel performance. My main strength as an analytics manager was my experience in each channel, allowing me to insightfully understand changes in channel performance and communicate actionable changes in the context of each unique channel.
                   <br /><br />
-                  My experience in digital marketing focuses on revenue-driving, high-engagement campaigns. I specialize in low-funnel shopping campaigns. In Q4 of 2024, my Google Ads campaigns averaged a 9.6 ROAS, 2.5% CTR, and 1.8% CRO. That same quarter, the affiliate program I managed drove an 18 ROAS. Combined with the other channels whose marketers I managed, our paid marketing initiatives averaged a 6.2 ROAS for the entire quarter. And that was with <i>no organic revenue</i> included!</p>
-                  <p class="case-company">American Outdoor Brands</p>
-                  <p class="case-description">
+                  My experience in digital marketing focuses on revenue-driving, high-engagement campaigns. I specialize in low-funnel shopping campaigns. In Q4 of 2024, my Google Ads campaigns averaged a 9.6 ROAS, 2.5% CTR, and 1.8% CRO. That same quarter, the affiliate program I managed drove an 18 ROAS. Combined with the other channels whose marketers I managed, our paid marketing initiatives averaged a 6.2 ROAS for the entire quarter. And that was with <em>no organic revenue</em> included!
+                </p>
+                <p class="case-company">American Outdoor Brands</p>
+                <p class="case-description">
                   All of the marketers I worked with had a healthy competition among one another, here were some of my career highlights:
                   <br /><br />
-                  The <a href="https://store.smith-wesson.com/for-women-by-women/" target="_blank">For Women By Women</a> page brought in 50K in total sales, 102K pageviews, and 40K visitors.
+                  The <a href="https://store.smith-wesson.com/for-women-by-women/" target="_blank" rel="noopener noreferrer">For Women By Women</a> page brought in 50K in total sales, 102K pageviews, and 40K visitors.
                   <br /><br />
-                  My <a href="https://store.smith-wesson.com/promo/national-knife-day-2020/" target="_blank">National Knife Day</a> campaign (email, PPC and sitewide sale) broke the company record for single day sales: 30K in revenue over 1.4K units with 50K sessions.
+                  My <a href="https://store.smith-wesson.com/promo/national-knife-day-2020/" target="_blank" rel="noopener noreferrer">National Knife Day</a> campaign (email, PPC and sitewide sale) broke the company record for single day sales: 30K in revenue over 1.4K units with 50K sessions.
                   <br /><br />
                   Until I broke it again about a year later with the knife blowout one-day-only sale: 253K in sales, 40K units over 11K orders, and 150K site sessions.
                 </p>
@@ -392,9 +267,10 @@
                 <h3 class="case-title">Shop Organic Traffic Growth</h3>
                 <p class="case-company">EquipmentShare</p>
                 <p class="case-description">
-                  One of my long-term goals when I took over the eCommerce team was to drive organic growth at no spend. My SEO strategy took the Shop site from less than 1K monthly views to 10k monthly views in the year and a half I lead the team. This was all done on zero budget: no backlinks, no paid placements, just content strategy. Before a company reorganization, the Shop subdomain had 4% of all backlinks for the entire domain but was driving 40% of the organic traffic.</p>
+                  One of my long-term goals when I took over the eCommerce team was to drive organic growth at no spend. My SEO strategy took the Shop site from less than 1K monthly views to 10K monthly views in the year and a half I led the team. This was all done on zero budget: no backlinks, no paid placements, just content strategy. Before a company reorganization, the Shop subdomain had 4% of all backlinks for the entire domain but was driving 40% of the organic traffic.
+                </p>
                 <figure>
-                    <img src="images/es-organic-growth.png" alt="Organic growth of the Shop subdomain">
+                  <img src="images/es-organic-growth.png" alt="Organic traffic growth chart for the EquipmentShare Shop subdomain" loading="lazy" />
                 </figure>
               </div>
 
@@ -402,9 +278,10 @@
                 <h3 class="case-title">Analytics Implementation</h3>
                 <p class="case-company">EquipmentShare</p>
                 <p class="case-description">
-                  I created, deployed, and maintain the Google Analytics (GA4) and Google Tag Manager implementations for the Shop subdomain. This includes everything from standing up javascript code to track pageload time in variables to pass through to GA4 for load time reporting, to pulling data layer variables into Tags which feed into custom GA4 audiences that marketers can use for segmented targeting in their respective channels.</p>
-                  <figure>
-                    <img src="images/gtm-version-screenshot.png" alt="Organic growth of the Shop subdomain">
+                  I created, deployed, and maintain the Google Analytics (GA4) and Google Tag Manager implementations for the Shop subdomain. This includes everything from standing up JavaScript code to track pageload time in variables to pass through to GA4 for load time reporting, to pulling data layer variables into Tags which feed into custom GA4 audiences that marketers can use for segmented targeting in their respective channels.
+                </p>
+                <figure>
+                  <img src="images/gtm-version-screenshot.png" alt="Google Tag Manager version history screenshot" loading="lazy" />
                 </figure>
               </div>
 
@@ -412,9 +289,10 @@
                 <h3 class="case-title">The Building Blocks Blog</h3>
                 <p class="case-company">EquipmentShare</p>
                 <p class="case-description">
-                  A significant contributor to the organic success of the site, the Building Blocks domain was another zero-budget initiative to help bolster our organic placement. Using parallel workflows, I consistently produced an average of 2 articles per week with in-depth dives into industry topics. Building Blocks was ranked #30 in <a href="https://bloggers.feedspot.com/heavy_equipment_blogs/" target="_blank">FeedSpot's top heavy equipment blogs</a>. I also built and maintained the homepage.</p>
-                  <figure>
-                    <img src="images/es-bb-blog-ranking.png" alt="Organic growth of the Shop subdomain">
+                  A significant contributor to the organic success of the site, the Building Blocks domain was another zero-budget initiative to help bolster our organic placement. Using parallel workflows, I consistently produced an average of 2 articles per week with in-depth dives into industry topics. Building Blocks was ranked #30 in <a href="https://bloggers.feedspot.com/heavy_equipment_blogs/" target="_blank" rel="noopener noreferrer">FeedSpot's top heavy equipment blogs</a>. I also built and maintained the homepage.
+                </p>
+                <figure>
+                  <img src="images/es-bb-blog-ranking.png" alt="FeedSpot top heavy equipment blogs ranking for Building Blocks" loading="lazy" />
                 </figure>
               </div>
 
@@ -423,28 +301,29 @@
                 <p class="case-company">American Outdoor Brands</p>
                 <p class="case-description">
                   While I'm not much of a graphic designer, pattern recognition and UX are my strong suits. For email marketing I've done IP warming, list segmentation, KPI analysis, email link tracking, and designing my own emails. Below is an email design from 2020. While the header and footer are dated, the email layout still exemplifies my preferred email design elements: timelessness, informative, and engaging.
-                  <figure>
-                    <img src="images/sw-mp-2-dark-email.png" alt="Smith & Wesson Email Sample">
-                  </figure>
+                </p>
+                <figure>
+                  <img src="images/sw-mp-2-dark-email-web.jpg" alt="Smith &amp; Wesson dark-theme email campaign sample" loading="lazy" />
+                </figure>
               </div>
 
-            </div>  
+            </div>
           </div>
-          <button class="arrow right">&#10095;</button>
 
+          <button class="arrow right" type="button" aria-label="Next case study">&#10095;</button>
         </div>
-        <div class="slider-dots"></div>
+        <div class="slider-dots" role="tablist" aria-label="Case study slides"></div>
       </div>
     </section>
 
     <section class="contact-cta">
       <div class="container cta-container">
         <div class="contact-container">
-          <h2 class="contact-title">Ready for an upgrade?</h2>
+          <h2 class="contact-title">Interested?</h2>
           <p class="contact-text">Let’s connect and build a comprehensive digital marketing strategy tailored to your business.</p>
 
           <!-- Email Icon -->
-          <svg version="1.1" id="mail-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="96.3 -4.7 45.1 46.2" style="enable-background:new 96.3 -4.7 45.1 46.2;" xml:space="preserve">
+          <svg version="1.1" id="mail-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="96.3 -4.7 45.1 46.2" xml:space="preserve" role="button" tabindex="0" aria-label="Toggle animated envelope">
             <path class="st0" d="M138.2,10.5H99.5c-1.7,0-3.1,1.4-3.1,3.1v24.8c0,1.7,1.4,3.1,3.1,3.1h38.7c1.7,0,3.1-1.4,3.1-3.1V13.6 C141.3,11.9,139.9,10.5,138.2,10.5z"/>
             <path class="st0" d="M125.6,30.7c-3.7-2.6-6.6-4.6-6.8-4.7l0,0L125.6,30.7z"/>
             <path id="env-lid" class="st0" d="M118.9,26L118.9,26c0,0,16-11.1,21.4-14.8c-0.5-0.5-1.2-0.8-2-0.8H99.5c-0.8,0-1.5,0.3-2,0.8 L118.9,26L118.9,26z"/>
@@ -455,12 +334,14 @@
             <path class="st3" d="M97.6,11.1c-0.6,0.5-1.3,1.5-1.3,2.4v24.9c0,1.7,1.4,3.1,3.1,3.1h38.8c0.8,0,1.4-0.3,2-0.7 C137.1,38.7,97.6,11.1,97.6,11.1z"/>
             <path class="st4" d="M140.3,11.2c-5.4,3.7-21.4,14.8-21.4,14.8l0,0c0.2,0.1,18.2,12.7,21.3,14.8c0.7-0.6,1.2-1.4,1.2-2.3v-25 C141.3,12.6,140.9,11.8,140.3,11.2z"/>
           </svg>
-          <br /><button id="email-button">Email Me</button>
+          <div>
+            <button id="email-button" type="button">Email Me</button>
+          </div>
         </div>
-    </div>
+      </div>
     </section>
 
-    <section class="hexagon-spacer">
+    <section class="hexagon-spacer" aria-hidden="true">
       <div class="hexagon-container">
         <div class="hexagon"></div>
         <div class="hexagon"></div>
@@ -471,133 +352,174 @@
       </div>
     </section>
 
-    <!-- ----------------- -->
     <!-- Cat Cards Section -->
-    <!-- ----------------- -->
-
     <section class="cat-cards">
       <div class="container cat-container">
-        <h2>How Many Cats Do You Have?</h2>
-        <p>My partner and I rescue cats. She picks the ones no one else wants. Here are a few of their stories.</p>
+        <h2 class="section-title">I have a lot of cats</h2>
+        <p class="section-intro">My wife and I rescue cats, they all have a story. She picks the ones no one else wants. Here are just a few:</p>
 
         <div class="page-content">
-          <div class="cat-card" tabindex="0">
+          <div class="cat-card" tabindex="0" role="button" aria-expanded="false">
             <div class="content">
-              <h2 class="title">Scout<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h2>
-              <p class="copy">The one that started our journey, the loss we never healed. He was found buried up to his neck by kids that were throwing rocks at his head. Our baby boy, we love them all in his name.</p>
+              <h3 class="title">Scout<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h3>
+              <p class="copy">The one that started our journey, we love them all in his name. He was found buried up to his neck by kids that were throwing rocks at his head.</p>
             </div>
           </div>
-          <div class="cat-card" tabindex="0">
+          <div class="cat-card" tabindex="0" role="button" aria-expanded="false">
             <div class="content">
-              <h2 class="title">Pippa<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h2>
+              <h3 class="title">Pippa<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h3>
               <p class="copy">Our paraplegic rescue. Her shelter wanted to put her down because she'd never have a decent quality of life. More than a few of my arm scars are bath time bites.</p>
             </div>
           </div>
-          <div class="cat-card" tabindex="0">
+          <div class="cat-card" tabindex="0" role="button" aria-expanded="false">
             <div class="content">
-              <h2 class="title">Albion<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h2>
-              <p class="copy">Left abandoned at my father-in-law's barn, his sales pitch was timeless: "he's too stupid to survive out here, but he's awfully pretty". Also, he's asthmatic and, of course, a runner.</p>
+              <h3 class="title">Albion<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h3>
+              <p class="copy">Left abandoned at a barn, he has tissue scarring from a few rough winters and is asthmatic.</p>
             </div>
           </div>
-          <div class="cat-card" tabindex="0">
+          <div class="cat-card" tabindex="0" role="button" aria-expanded="false">
             <div class="content">
-              <h2 class="title">Luna<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h2>
-              <p class="copy">Her mom was killed at a young age. She's the total package: behavioral issues, allergies, and loves to over eat. The only one that loves me more than she loves my partner.</p>
+              <h3 class="title">Luna<span class="arrow-wrapper"><span class="title-arrow">&#8679;</span></span></h3>
+              <p class="copy">Her mom was killed at a young age. She's the total package: behavioral issues, allergies, and loves to overeat. Naturally I'm her favorite.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- --------------------- -->
-    <!-- Music Players Section -->
-    <!-- --------------------- -->
+    <!-- Projects Build Section -->
+    <section class="build-projects">
+      <div class="container build-container">
+        <h2 class="section-title">I like to build</h2>
+        <p class="section-intro">Outside of marketing and analytics, I enjoy tinkering with code and building small tools and mods. Here are a couple of projects I've shared on GitHub:</p>
 
-    <section class="spotify-player">
-    <div class="container text-left">
-      <h2>What are you listening to?</h2>
-      <p>Enmy is my find of the year, but scroll through the album covers to see a few playlists and click the cover to queue it up.</p>
-    </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card-body">
+              <div class="project-card-header">
+                <span class="project-icon" aria-hidden="true"><i class="fa-solid fa-display"></i></span>
+                <div>
+                  <h3 class="project-title">Night-Lite</h3>
+                  <span class="project-tag">Windows Utility</span>
+                </div>
+              </div>
+              <p class="project-description">
+                A lightweight, unintrusive Windows desktop app I built to manage screen color temperature and brightness as a cleaner alternative to the built-in Windows Night Light.
+              </p>
+            </div>
+            <div class="project-card-footer">
+              <a href="https://github.com/Jonathonathon/Night-Lite" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>View on GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square project-link-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
 
-    <div class="album-cover">
-      <div class="swiper">
-        <div class="swiper-wrapper">
-          <div class="swiper-slide" data-id="3TVl38ouD2Q2k8c36lpswQ" data-type="playlist">
-            <img src="images/80s-playlist-image.jpg" alt="80s" />
-            <div class="overlay"><ion-icon name="logo-spotify"></ion-icon></div>
-          </div>
-          <div class="swiper-slide" data-id="7HTzuZ3SYzr2WoTUlQxNFG" data-type="playlist">
-            <img src="images/90s-playlist-image.jpg" alt="90s" />
-            <div class="overlay"><ion-icon name="logo-spotify"></ion-icon></div>
-          </div>
-          <div class="swiper-slide" data-id="4UOmWeGlogdlCtmPiy3jIZ" data-type="playlist">
-            <img src="images/breaking-benjamin-playlist-image.jpg" alt="Breaking Benjamin" />
-            <div class="overlay"><ion-icon name="logo-spotify"></ion-icon></div>
-          </div>
-          <div class="swiper-slide" data-id="09fX9hpRXuRXChFChOKU5L" data-type="playlist">
-            <img src="images/enmy-playlist-image.webp" alt="Enmy" />
-            <div class="overlay"><ion-icon name="logo-spotify"></ion-icon></div>
-          </div>
-          <div class="swiper-slide" data-id="1EsWiQl1BcFqxxnDqgVuW4" data-type="playlist">
-            <img src="images/gravity-kills-playlist-image.jpg" alt="Gravity Kills" />
-            <div class="overlay"><ion-icon name="logo-spotify"></ion-icon></div>
-          </div>
+          <article class="project-card">
+            <div class="project-card-body">
+              <div class="project-card-header">
+                <span class="project-icon" aria-hidden="true"><i class="fa-solid fa-gamepad"></i></span>
+                <div>
+                  <h3 class="project-title">Final Fantasy Resonance Mods</h3>
+                  <span class="project-tag">Steam Game Mods</span>
+                </div>
+              </div>
+              <p class="project-description">
+                A series of community mods and quality-of-life tweaks I made for the Steam game <em>Final Fantasy Resonance</em>, including custom skill sorters, AP expansions, and spell adjustments.
+              </p>
+            </div>
+            <div class="project-card-footer">
+              <a href="https://github.com/Jonathonathon/final-fantasy-resonance-mods" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                <span>View on GitHub</span>
+                <i class="fa-solid fa-arrow-up-right-from-square project-link-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="music-embed-wrapper">
-      <iframe
-      id="spotify-iframe"
-      style="border-radius:12px"
-      src="https://open.spotify.com/embed/playlist/3TVl38ouD2Q2k8c36lpswQ?utm_source=generator"
-      width="100%"
-      height="80"
-      frameBorder="0"
-      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-      loading="lazy">
-    </iframe>
-    </div>
-  </section>
+    <!-- Music Players Section -->
+    <section class="spotify-player">
+      <div class="container">
+        <div class="text-left">
+          <h2 class="section-title">I love music</h2>
+          <p class="section-intro">Currently watching the AI music landscape with a cautiously optimistic eye. Scroll through the album covers to see a few playlists and click the cover to queue it up.</p>
+        </div>
 
+        <div class="album-cover">
+          <div class="swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide" data-id="3TVl38ouD2Q2k8c36lpswQ" data-type="playlist" role="button" tabindex="0" aria-label="Play 80s playlist">
+                <img src="images/80s-playlist-image.jpg" alt="80s Playlist" loading="lazy" />
+                <div class="overlay"><i class="fa-brands fa-spotify" aria-hidden="true"></i></div>
+              </div>
+              <div class="swiper-slide" data-id="7HTzuZ3SYzr2WoTUlQxNFG" data-type="playlist" role="button" tabindex="0" aria-label="Play 90s playlist">
+                <img src="images/90s-playlist-image.jpg" alt="90s Playlist" loading="lazy" />
+                <div class="overlay"><i class="fa-brands fa-spotify" aria-hidden="true"></i></div>
+              </div>
+              <div class="swiper-slide" data-id="4UOmWeGlogdlCtmPiy3jIZ" data-type="playlist" role="button" tabindex="0" aria-label="Play Breaking Benjamin playlist">
+                <img src="images/breaking-benjamin-playlist-image.jpg" alt="Breaking Benjamin Playlist" loading="lazy" />
+                <div class="overlay"><i class="fa-brands fa-spotify" aria-hidden="true"></i></div>
+              </div>
+              <div class="swiper-slide" data-id="09fX9hpRXuRXChFChOKU5L" data-type="playlist" role="button" tabindex="0" aria-label="Play Enmy playlist">
+                <img src="images/enmy-playlist-image.webp" alt="Enmy Playlist" loading="lazy" />
+                <div class="overlay"><i class="fa-brands fa-spotify" aria-hidden="true"></i></div>
+              </div>
+              <div class="swiper-slide" data-id="1EsWiQl1BcFqxxnDqgVuW4" data-type="playlist" role="button" tabindex="0" aria-label="Play Gravity Kills playlist">
+                <img src="images/gravity-kills-playlist-image.jpg" alt="Gravity Kills Playlist" loading="lazy" />
+                <div class="overlay"><i class="fa-brands fa-spotify" aria-hidden="true"></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
 
-    <!-- 
-    <section class="burner">
-      <div class="container burner-container">
+        <div class="music-embed-wrapper">
+          <iframe
+            id="spotify-iframe"
+            title="Spotify Playlist Player"
+            src="https://open.spotify.com/embed/playlist/3TVl38ouD2Q2k8c36lpswQ?utm_source=generator"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+        </div>
       </div>
-    </section>  
-    -->
+    </section>
 
   </main>
 
   <footer class="footer">
-  <div class="container footer-container">
-    <div class="social-icons">
-      <a href="mailto:jonathonblevins@gmail.com" class="social-link" aria-label="Email">
-        <img src="images/email-icon.png" alt="Email icon" class="social-img" />
-      </a>
-      <a href="https://www.linkedin.com/in/jonathonblevins/" class="social-link" target="_blank" aria-label="LinkedIn">
-        <img src="images/linkedin-icon.png" alt="LinkedIn icon" class="social-img" />
-      </a>
-      <a href="https://github.com/Jonathonathon" class="social-link" target="_blank" aria-label="GitHub">
-        <img src="images/github-icon.png" alt="GitHub icon" class="social-img" />
-      </a>
-      <a href="https://codepen.io/jonathonathon" class="social-link" target="_blank" aria-label="Codepen">
-        <img src="images/codepen-icon.png" alt="Codepen icon" class="social-img" />
-      </a>
-      <a href="https://bsky.app/profile/jonathonathon.bsky.social" class="social-link" target="_blank" aria-label="Bluesky">
-        <img src="images/bluesky-icon.png" alt="Bluesky icon" class="social-img" />
-      </a>
+    <div class="container footer-container">
+      <div class="social-icons">
+        <a href="mailto:jonathonblevins@gmail.com" class="social-link" aria-label="Email">
+          <img src="images/email-icon.png" alt="Email" class="social-img" />
+        </a>
+        <a href="https://www.linkedin.com/in/jonathonblevins/" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="images/linkedin-icon.png" alt="LinkedIn" class="social-img" />
+        </a>
+        <a href="https://github.com/Jonathonathon" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="images/github-icon.png" alt="GitHub" class="social-img" />
+        </a>
+        <a href="https://bsky.app/profile/jonathonathon.bsky.social" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Bluesky">
+          <img src="images/bluesky-icon.png" alt="Bluesky" class="social-img" />
+        </a>
+        <a href="https://codepen.io/jonathonathon" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="CodePen">
+          <img src="images/codepen-icon.png" alt="CodePen" class="social-img" />
+        </a>
+      </div>
+      <p class="footer-text">&copy; 2026 Jonathon Blevins. All rights reserved.</p>
     </div>
-    <p class="footer-text">&copy; 2025 Jonathon Blevins. All rights reserved.</p>
+  </footer>
+
+  <div class="image-modal-overlay" id="imageModal" role="dialog" aria-modal="true" aria-label="Expanded image preview">
+    <button class="modal-close" type="button" aria-label="Close image preview">&times;</button>
+    <img src="" alt="Expanded preview" id="modalImage" />
   </div>
-</footer>
-
-<div class="image-modal-overlay" id="imageModal">
-  <img src="" alt="Expanded Image" id="modalImage">
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
 
 </body>
 </html>
